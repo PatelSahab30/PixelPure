@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PixelPure · Denoising lab</title>
+<link rel="stylesheet" href="style.css">
+<header><div><strong><i>▦</i> PixelPure</strong><span>IMAGE PROCESSING LAB</span></div><div><small>● &nbsp; Local processing</small><button id="save">Export PNG ↓</button></div></header>
+<main>
+<section class="top"><div><h1>Noise removal</h1><p>Compare four filters on the same image, pixel for pixel.</p></div>
+<div><button id="demo">Demo scene</button> <button id="open">＋ Open image</button><input hidden type="file" id="file" accept="image/jpeg,image/png,image/webp"></div></section>
+<div class="layout">
+<aside>
+<div class="row"><b>Experiment</b><button class="link" id="reset">Reset</button></div>
+<label for="mode">Source</label><select id="mode"><option value="simulate">Add synthetic noise</option><option value="direct">Denoise as supplied</option></select>
+<fieldset id="sim">
+<label for="type">Noise model</label><select id="type"><option value="Impulse">Salt &amp; pepper</option><option>Gaussian</option></select>
+<label for="level"><span id="unit">Density</span> <output id="amount"></output></label>
+<input type="range" min="0" max="50" id="level" value="12">
+<label for="seed">Random seed</label><input type="number" min="0" max="4294967295" id="seed" value="42">
+</fieldset>
+<label for="kernel">Kernel size</label><select id="kernel"><option value="3">3 × 3</option><option value="5">5 × 5</option><option value="7">7 × 7</option></select>
+<p>PNG, JPEG or WebP. Working copy fits within 960 × 720. Images stay in this browser.</p>
+</aside>
+<article>
+<div class="row"><b id="name">Sunset ridge</b><small id="info" role="status"></small></div>
+<div class="stage" id="stage">
+<canvas id="after"></canvas><canvas id="before"></canvas>
+<span id="left">Noisy</span><span id="right">Median</span><div id="line"><b>↔</b></div>
+<input aria-label="Comparison split" type="range" id="split" value="48">
+</div>
+<div class="row"><label for="baseline">Compare with</label><select id="baseline"><option value="input">Filter input</option><option value="clean">Original</option></select></div>
+</article>
+</div>
+<section class="results"><div class="row"><b>Filter comparison</b><button class="link" id="csv">Export CSV ↓</button></div>
+<p id="note"></p><div id="scores"></div></section>
+</main><script src="engine.js"></script><script src="app.js"></script></html>
