@@ -44,4 +44,3 @@ article .row:last-child{justify-content:flex-end}
 #scores span{display:block;margin:7px 0;font-size:20px}
 #note{font-size:13px}
 @media(max-width:820px){.layout{grid-template-columns:1fr}header span,header small{display:none}.top{align-items:start;flex-direction:column}#scores{grid-template-columns:repeat(2,1fr)}.stage{height:55vw}article{padding:12px}.row{flex-wrap:wrap}}
-

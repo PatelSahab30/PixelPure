@@ -3,7 +3,7 @@
 **Which filter removes noise without erasing detail?** Compare mean, median, Gaussian and bilateral filters on exactly the same RGB pixels. Drag the split view to inspect edges, then export the selected result as PNG and all scores as CSV.
 
 [![Verify PixelPure](https://github.com/PatelSahab30/PixelPure/actions/workflows/verify.yml/badge.svg)](https://github.com/PatelSahab30/PixelPure/actions/workflows/verify.yml)
-[Download offline](https://github.com/PatelSahab30/PixelPure/archive/refs/heads/main.zip) · [Experiment design](docs/method.md) · [Raw results](analysis/results.csv)
+[**Open live demo**](https://patelsahab30.github.io/PixelPure/) · [Download offline](https://github.com/PatelSahab30/PixelPure/archive/refs/heads/main.zip) · [Experiment design](docs/method.md) · [Raw results](analysis/results.csv)
 
 ![PixelPure comparing a noisy sunset scene and a median-filtered version](docs/preview.png)
 
