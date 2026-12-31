@@ -11,5 +11,6 @@ jobs:
         with:
           node-version: 24
       - run: node --check app.js
-      - run: node --test analysis/engine.test.js
+      - run: node --test analysis/*.test.js
       - run: node analysis/benchmark.js --check
+      - run: python3 analysis/summary.py

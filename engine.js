@@ -1,5 +1,5 @@
 // Packed 8-bit RGB throughout. The browser and benchmark run the same functions.
-const Pure = (() => {
+function createPure() {
   const byte = x => Math.min(255, Math.max(0, Math.round(x)))
   const methods = ['Mean', 'Median', 'Gaussian', 'Bilateral']
 
@@ -129,5 +129,6 @@ const Pure = (() => {
     return rgb
   }
   return {methods,corrupt,filter,metrics,scene}
-})()
+}
+const Pure=createPure()
 if (typeof module!=='undefined') module.exports=Pure
